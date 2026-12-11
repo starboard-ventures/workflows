@@ -7,6 +7,9 @@ on:
       environment:
         required: true
         type: string
+      eksenvironment:
+        required: true
+        type: string
       project:
         required: true
         type: string
